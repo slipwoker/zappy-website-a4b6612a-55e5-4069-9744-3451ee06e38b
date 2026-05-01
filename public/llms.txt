@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+רואה חשבון לעסקים קטנים וסטארטאפים עם ניסיון מוכח. לירן רואה חשבון מציע ייעוץ מס מקצועי, הנהלת חשבונות ופתרונות פיננסיים שיחסכו לך כסף ויקדמו את העסק. התחל עכשיו!
+
+### שירותים
+https://example.com/services
+שירותי הנהלת חשבונות לפרילנסרים, עסקים קטנים וסטארטאפים — הכל תחת קורת גג אחת. גלה כיצד הפתרונות הפיננסיים שלנו חוסכים לך זמן, כסף ועגמת נפש. בדוק את החבילות שלנו!
+
+### אודות
+https://example.com/about
+למד מי עומד מאחורי לירן רואה חשבון — מומחה פיננסי עם שנות ניסיון בליווי עסקים קטנים וסטארטאפים ישראליים. גישה אישית, מקצועיות ללא פשרות ותוצאות שמדברות בעד עצמן. הכר אותנו!
+
+### צור קשר
+https://example.com/contact
+יש לך שאלה על מס, חשבונאות או ניהול פיננסי? צור קשר עם לירן רואה חשבון עוד היום וקבל ייעוץ מס לבעלי עסקים מותאם אישית. אנחנו כאן לענות, לייעץ ולעזור לך לצמוח. פנה אלינו עכשיו!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
